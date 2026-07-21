@@ -1,0 +1,3 @@
+I want to push this application to GitHub below is my GitHub repo url don't push the readme because I have already created a readme file on GitHub don't push the prd file - it's not important 
+remember I will deploy the project so push the important
+GitHub repo url: https://github.com/Philemon1914/craveDash/tree/main
